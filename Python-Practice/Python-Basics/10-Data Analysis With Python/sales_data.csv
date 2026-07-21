@@ -1,0 +1,6 @@
+Transaction ID,Date,Product Category,Product Name,Units Sold,Unit Price,Total Revenue,Region,Payment Method
+10001,2024-01-01,Electronics,iPhone 14 Pro,2,999.99,1999.98,North,Card
+10002,2024-01-02,Home Appliances,Dyson V11 Vacuum,1,499.99,499.99,South,Cash
+10003,2024-01-03,Clothing,Levi's 501 Jeans,3,69.99,209.97,East,Card
+10004,2024-01-04,Books,The Da Vinci Code,4,15.99,63.96,West,Card
+10005,2024-01-05,Beauty Products,Neutrogena Skincare Set,1,89.99,89.99,North,Cash
