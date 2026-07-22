@@ -4,7 +4,7 @@ pandas
 matplotlib
 seaborn
 flask
-memeory_profiler
+memory_profiler
 streamlit
 scikit-learn
 bs4
